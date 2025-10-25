@@ -1,0 +1,33 @@
+version: '3.9'
+
+services:
+  postgres_sidik:
+    image: postgres:15
+    container_name: postgres_sidik
+    env_file:
+      - .env
+    ports:
+      - "22066:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - db_network
+
+  pgadmin_sidik:
+    image: dpage/pgadmin4:latest
+    container_name: pgadmin_sidik
+    env_file:
+      - .env
+    ports:
+      - "44066:80"
+    depends_on:
+      - postgres_sidik
+    networks:
+      - db_network
+
+volumes:
+  postgres_data:
+
+networks:
+  db_network:
+    driver: bridge
