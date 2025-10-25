@@ -1,8 +1,8 @@
 # UTS Manajemen Basis Data — PostgreSQL Docker Project
 
-**Nama:** Sidik  
+**Nama:** Sidik Abdul Zabar  
 **NIM:** 1237050066  
-**Kelas:** TI-V
+**Kelas:** IF-D
 
 ---
 
